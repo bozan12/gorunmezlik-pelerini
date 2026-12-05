@@ -6,7 +6,7 @@ if [ ! -x .venv/bin/python ]; then
     read -r -p "Press Return to close..."
     exit 1
 fi
-.venv/bin/python -u invisibility_cloak.py "$@"
+.venv/bin/python -u gorunmezlik_pelerini.py "$@"
 status=$?
 if [ "$status" -ne 0 ]; then
     read -r -p "Press Return to close..."
